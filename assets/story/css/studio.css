@@ -1252,3 +1252,19 @@ footer.site-footer .trust-line {
 		max-width: 100%;
 	}
 }
+
+/* ChoreBox: quiet "Made for iPhone Duo" text tag under the store CTA */
+.device-tag {
+	display: inline-block;
+	padding: 0.18rem 0.6rem;
+	border: 1px solid var(--line-strong);
+	border-radius: 999px;
+	color: var(--ice-dim);
+	font-family: "Outfit", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+	font-size: 0.62rem;
+	font-weight: 600;
+	letter-spacing: 0.14em;
+	line-height: 1.4;
+	text-transform: uppercase;
+	white-space: nowrap;
+}
