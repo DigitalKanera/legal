@@ -1252,3 +1252,68 @@ footer.site-footer .trust-line {
 		max-width: 100%;
 	}
 }
+
+/* ChoreBox: quiet "Supports iPhone Duo" text tag beside the store badge */
+.device-tag {
+	display: inline-block;
+	padding: 0.18rem 0.6rem;
+	border: 1px solid var(--line-strong);
+	border-radius: 999px;
+	color: var(--ice-dim);
+	font-family: "Outfit", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+	font-size: 0.62rem;
+	font-weight: 600;
+	position: relative;
+	letter-spacing: 0.14em;
+	line-height: 1.4;
+	text-transform: uppercase;
+	white-space: nowrap;
+}
+
+/* ChoreBox: badge + tag on one row, vertically centered; wraps on narrow phones */
+.store-badge-row {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 0.6rem 0.75rem;
+	max-width: 100%;
+}
+
+/* ChoreBox: same traveling fiber packet as the eyebrow / Coming Soon pills (cyber.css pill-packet) */
+.device-tag::before {
+	content: "";
+	position: absolute;
+	inset: -1px;
+	border-radius: inherit;
+	padding: 1px;
+	pointer-events: none;
+	background: linear-gradient(
+		90deg,
+		transparent 0%,
+		transparent 38%,
+		var(--fiber, #4ae8f0) 48%,
+		var(--fiber-core, #f2ffff) 50%,
+		var(--fiber, #4ae8f0) 52%,
+		transparent 62%,
+		transparent 100%
+	);
+	background-size: 240% 100%;
+	background-position: 0 0;
+	-webkit-mask:
+		linear-gradient(#fff 0 0) content-box,
+		linear-gradient(#fff 0 0);
+	-webkit-mask-composite: xor;
+	mask:
+		linear-gradient(#fff 0 0) content-box,
+		linear-gradient(#fff 0 0);
+	mask-composite: exclude;
+	animation: pill-packet 5.4s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.device-tag::before {
+		animation: none;
+		background: rgba(74, 232, 240, 0.55);
+		background-size: auto;
+	}
+}
