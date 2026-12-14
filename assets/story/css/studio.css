@@ -1317,3 +1317,46 @@ footer.site-footer .trust-line {
 		background-size: auto;
 	}
 }
+
+/*
+	Landscape ≤980px: Story never stacks .spotlight.style3 (portrait-only),
+	but studio’s home-triple is width:100%, which starves .content in a row.
+	These rules must not match portrait or width ≥981px.
+*/
+@media screen and (orientation: landscape) and (max-width: 980px) {
+	.spotlight.style3 .content,
+	.spotlight.product-hero .content {
+		flex: 1 1 0;
+		min-width: 0;
+		width: auto;
+		max-width: none;
+		overflow-wrap: break-word;
+	}
+
+	.spotlight.style3.iphone .image.home-triple {
+		flex: 0 1 46%;
+		align-self: center !important;
+		width: 46% !important;
+		max-width: 46% !important;
+		margin: 0 1.5rem 0 0 !important;
+	}
+
+	.spotlight.style3.iphone.orient-left .image.home-triple {
+		margin: 0 0 0 1.5rem !important;
+	}
+
+	.spotlight.style3.iphone .image.home-triple .home-triple-phone {
+		max-width: calc((100vh - 6rem) * 1320 / 2868);
+	}
+}
+
+@media screen and (orientation: landscape) and (max-width: 980px) and (max-height: 520px) {
+	.spotlight.style3 {
+		padding-top: 2rem;
+		padding-bottom: 1.5rem;
+	}
+
+	.spotlight.style3 .image:not(.home-triple) {
+		--phone-w: min(8.125rem, calc((100vh - 5rem) * 1320 / 2868));
+	}
+}
