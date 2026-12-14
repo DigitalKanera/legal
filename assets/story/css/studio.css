@@ -1253,7 +1253,7 @@ footer.site-footer .trust-line {
 	}
 }
 
-/* ChoreBox: quiet "Made for iPhone Duo" text tag under the store CTA */
+/* ChoreBox: quiet "Supports iPhone Duo" text tag beside the store badge */
 .device-tag {
 	display: inline-block;
 	padding: 0.18rem 0.6rem;
@@ -1267,4 +1267,13 @@ footer.site-footer .trust-line {
 	line-height: 1.4;
 	text-transform: uppercase;
 	white-space: nowrap;
+}
+
+/* ChoreBox: badge + tag on one row, vertically centered; wraps on narrow phones */
+.store-badge-row {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 0.6rem 0.75rem;
+	max-width: 100%;
 }
