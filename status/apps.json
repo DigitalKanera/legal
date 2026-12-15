@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26T08:26:00-05:00",
+  "updated": "2026-12-15T08:22:00-05:00",
   "needsYou": [],
   "deadlines": [],
   "apps": [
@@ -21,18 +21,18 @@
     },
     {
       "name": "TipForge",
-      "version": "1.0.2 (30)",
+      "version": "1.0.3 (39)",
       "status": "Live",
-      "since": "Oct 26",
-      "sinceDate": "2026-10-26",
+      "since": "Dec 14",
+      "sinceDate": "2026-12-14",
       "color": "green"
     },
     {
       "name": "ChoreBox",
-      "version": "1.0.2 (15)",
+      "version": "1.0.3 (20)",
       "status": "Live",
-      "since": "Oct 26",
-      "sinceDate": "2026-10-26",
+      "since": "Dec 14",
+      "sinceDate": "2026-12-14",
       "color": "green"
     },
     {
