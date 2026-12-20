@@ -180,21 +180,29 @@
 	to { stroke-dashoffset: -1000; }
 }
 
-.spotlight.style3:hover .fiber-glass {
-	stroke: rgba(74, 232, 240, 0.5);
+@media (hover: hover) and (pointer: fine) {
+	.spotlight.style3:hover .fiber-glass {
+		stroke: rgba(74, 232, 240, 0.5);
+	}
 }
 
-.spotlight.style3:hover .fiber-glow {
-	stroke-opacity: 0.72;
+@media (hover: hover) and (pointer: fine) {
+	.spotlight.style3:hover .fiber-glow {
+		stroke-opacity: 0.72;
+	}
 }
 
-.spotlight.style3:hover .fiber-core {
-	stroke: #ffffff;
-	stroke-width: 1.5;
+@media (hover: hover) and (pointer: fine) {
+	.spotlight.style3:hover .fiber-core {
+		stroke: #ffffff;
+		stroke-width: 1.5;
+	}
 }
 
-.spotlight.style3:hover .image {
-	box-shadow: 0 0 28px rgba(74, 232, 240, 0.16);
+@media (hover: hover) and (pointer: fine) {
+	.spotlight.style3:hover .image {
+		box-shadow: 0 0 28px rgba(74, 232, 240, 0.16);
+	}
 }
 
 /* --- Pill / chip traveling border ------------------------------------- */
@@ -240,9 +248,11 @@
 	to { background-position: 240% 0; }
 }
 
-.spotlight.style3:hover .eyebrow {
-	color: var(--fiber-core, #f2ffff);
-	border-color: rgba(74, 232, 240, 0.55);
+@media (hover: hover) and (pointer: fine) {
+	.spotlight.style3:hover .eyebrow {
+		color: var(--fiber-core, #f2ffff);
+		border-color: rgba(74, 232, 240, 0.55);
+	}
 }
 
 /* --- Mobile: keep packets, drop the heavier glow layer ---------------- */
